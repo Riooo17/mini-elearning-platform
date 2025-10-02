@@ -1,0 +1,54 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f4f6f9;
+}
+
+header {
+  background: #3498db;
+  padding: 15px;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  margin: 0;
+}
+
+h2, h3 {
+  color: #333;
+}
+
+.course {
+  background: #fff;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #3498db;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #217dbb;
+}
+
+.ai-box {
+  margin-top: 15px;
+  padding: 10px;
+  background: #eef6ff;
+  border-left: 4px solid #3498db;
+  border-radius: 6px;
+  font-style: italic;
+  white-space: pre-wrap; /* preserves streaming text */
+}
